@@ -1,0 +1,10 @@
+{
+  "name": "brain972-appnocopy",
+  "version": "1.0.0",
+  "description": "Protects the brain of an app (formulas, prices, scores, recommendations) from being copied by AI. Free check included.",
+  "author": {
+    "name": "Brain972",
+    "email": "brain972@proton.me"
+  },
+  "license": "MIT"
+}

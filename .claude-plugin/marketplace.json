@@ -1,0 +1,17 @@
+{
+  "name": "brain972-appnocopy",
+  "owner": {
+    "name": "Brain972",
+    "email": "brain972@proton.me"
+  },
+  "metadata": {
+    "description": "Brain972 skills: protect the brain of your app from being copied by AI."
+  },
+  "plugins": [
+    {
+      "name": "brain972-appnocopy",
+      "source": "./",
+      "description": "Protects the brain of an app (formulas, prices, scores, recommendations) from being copied by AI. Free check included."
+    }
+  ]
+}
