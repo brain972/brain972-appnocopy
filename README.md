@@ -48,7 +48,7 @@ Then ask: **"What could an AI copy from my app?"**
 |---|---|
 | The check of your app, and the demo | Free |
 | Protect an app you already have | Free, or with a donation of $1 or more if you like |
-| Create a new protected app | $79 |
+| Create a new protected app | $499 |
 
 The result is the same with or without a donation. Hosting and domain names are paid to other companies and are not included.
 
@@ -56,7 +56,7 @@ The result is the same with or without a donation. Hosting and domain names are 
 
 1. **Run the free check first.** It tells you whether your app has something worth protecting.
 2. **Write to [brain972@proton.me](mailto:brain972@proton.me)** and say whether you want to protect an existing app or create a new one. Do not send passwords, customer data or your formulas.
-3. **Brain972 replies by email** with your code. For a new app, the reply first explains how to pay the $79. For an existing app, a donation is up to you.
+3. **Brain972 replies by email** with your code. For a new app, the reply first explains how to pay the $499. For an existing app, a donation is up to you.
 
 ## Your engine and your data
 
