@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moving quote (demo)</title>
+<style>body{font:16px/1.5 system-ui;max-width:26rem;margin:2rem auto;padding:0 1rem}label{display:block;margin:.6rem 0}select,input,button{font:inherit;padding:.4rem;width:100%;box-sizing:border-box}output{display:block;font-size:1.5rem;margin-top:1rem}</style>
+<h1>Moving quote</h1><p>Demo with made-up values.</p>
+<label>Volume (m3)<input id="volume" type="number" min="5" max="80" step="5" value="20"></label>
+<label>Floor<input id="floor" type="number" min="0" max="10" value="2"></label>
+<label>Lift<select id="lift"><option>yes<option>no</select></label>
+<label>Distance (km)<select id="distance"><option>10<option>50<option>100<option>300<option>600</select></label>
+<label>Month<input id="month" type="number" min="1" max="12" value="6"></label>
+<label>Fragile items<select id="fragile"><option>none<option>some<option>a lot</select></label>
+<button id="go">Get my price</button><output id="out" aria-live="polite"></output>
+<script>
+// BEFORE: the whole engine is here, readable by anyone who opens the page source.
+const RATES = { base: 187, m3: 16.35, stairs: 0.0725, lift: 0.0185, km: 1.137, season: [0.913, 0.927, 0.965, 0.988, 1.035, 1.184, 1.267, 1.243, 1.071, 0.982, 0.934, 1.012], fragile: { none: 1, some: 1.083, 'a lot': 1.217 }, second: 47 };
+function quote(i, s) {
+    const trucks = i.volume > s.second ? 2 : 1;
+    const raw = (s.base * trucks + s.m3 * i.volume + s.km * i.distance) * (1 + i.floor * (i.lift === 'yes' ? s.lift : s.stairs)) * s.season[i.month - 1] * s.fragile[i.fragile];
+    return { price: Math.round(raw / 5) * 5, trucks };
+}
+go.onclick=()=>{const r=quote({volume:+volume.value,floor:+floor.value,lift:lift.value,distance:+distance.value,month:+month.value,fragile:fragile.value},RATES);out.textContent=r.price+" EUR, "+r.trucks+" truck(s)"};
+</script></html>
