@@ -10,7 +10,7 @@ Help the owner keep what makes their app valuable: the formulas, rules and know-
 
 - **Free check:** works right away, with this file alone.
 - **Protect an existing app:** free, or with a donation of $1 or more if the owner likes. Needs an access code.
-- **Create a new protected app:** $79. Needs an access code.
+- **Create a new protected app:** $499. Needs an access code.
 
 The skill includes at least 6 anti-copy protections.
 
@@ -41,11 +41,11 @@ Finish with one honest sentence: is it worth protecting? If nothing is specific 
 
 ## 2. The protected version
 
-If the owner wants to go further, explain in a few words what they get: the same app for their customers, an engine that is no longer in the pages, a tested result and a clear report. If the engine works on free text or on a very large number of possible cases, warn them now that it may get fewer than 6 protections, before they pay or send anything. Say the price at the same time: $79 to create a new protected app, free or with an optional donation to protect an existing one. Hosting and domain names are not included.
+If the owner wants to go further, explain in a few words what they get: the same app for their customers, an engine that is no longer in the pages, a tested result and a clear report. If the engine works on free text or on a very large number of possible cases, warn them now that it may get fewer than 6 protections, before they pay or send anything. Say the price at the same time: $499 to create a new protected app, free or with an optional donation to protect an existing one. Hosting and domain names are not included.
 
 Then ask for their access code and the service address, both given by Brain972. If they have no code, tell them to write to brain972@proton.me, saying whether the app is new or existing, without passwords, customer data or formulas:
 
-- new app: Brain972 replies with how to pay the $79, then sends the code;
+- new app: Brain972 replies with how to pay the $499, then sends the code;
 - existing app: a donation is possible, by email too. Mention it once, never insist, and say that the result is the same without it.
 
 Never invent a payment link. The owner writes and pays by themselves. Never take payment details, and never say that a payment arrived: you cannot see it. Until they have a code, stop here and leave them the result of the check.
